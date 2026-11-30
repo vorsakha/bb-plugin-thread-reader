@@ -9,7 +9,7 @@ Listen to a BB thread, a single message, or text you select. The player lets you
 You need BB 0.50 or later.
 
 ```sh
-bb plugin install git:https://github.com/vorsakha/bb-plugin-thread-reader.git@v0.1.7
+bb plugin install git:https://github.com/vorsakha/bb-plugin-thread-reader.git@v0.1.8
 ```
 
 ## Choose a narration provider
